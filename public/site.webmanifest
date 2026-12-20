@@ -1,0 +1,16 @@
+{
+  "name": "sonpt.dev",
+  "short_name": "sonpt.dev",
+  "description": "Free, fast, privacy-first web utilities by Pham Thanh Son",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

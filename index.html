@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2563eb" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Phạm Thanh Sơn" />
+    <title>sonpt.dev | Công cụ Web &amp; Dev Miễn phí bởi Phạm Thanh Sơn</title>
+    <meta
+      name="description"
+      content="Hệ sinh thái công cụ web miễn phí của Phạm Thanh Sơn: 26 công cụ chỉnh sửa ảnh AI (Image Tools) và 37 công cụ lập trình offline (Useful Tools). Nhanh, riêng tư, không quảng cáo."
+    />
+    <meta
+      name="keywords"
+      content="sonpt.dev, Phạm Thanh Sơn, công cụ web miễn phí, chỉnh sửa ảnh online miễn phí, công cụ lập trình offline, image tools, useful tools, developer tools"
+    />
+    <link rel="canonical" href="https://sonpt.dev/" />
+    <link rel="alternate" hreflang="vi" href="https://sonpt.dev/" />
+    <link rel="alternate" hreflang="en" href="https://sonpt.dev/en" />
+    <link rel="alternate" hreflang="x-default" href="https://sonpt.dev/" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="sonpt.dev" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta
+      property="og:title"
+      content="sonpt.dev | Công cụ Web &amp; Dev Miễn phí bởi Phạm Thanh Sơn"
+    />
+    <meta
+      property="og:description"
+      content="Hệ sinh thái công cụ web miễn phí của Phạm Thanh Sơn: 26 công cụ chỉnh sửa ảnh AI (Image Tools) và 37 công cụ lập trình offline (Useful Tools). Nhanh, riêng tư, không quảng cáo."
+    />
+    <meta property="og:url" content="https://sonpt.dev/" />
+    <meta property="og:image" content="https://sonpt.dev/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="sonpt.dev: Hệ sinh thái công cụ web miễn phí của Phạm Thanh Sơn"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="sonpt.dev | Công cụ Web &amp; Dev Miễn phí bởi Phạm Thanh Sơn"
+    />
+    <meta
+      name="twitter:description"
+      content="Hệ sinh thái công cụ web miễn phí của Phạm Thanh Sơn: 26 công cụ chỉnh sửa ảnh AI (Image Tools) và 37 công cụ lập trình offline (Useful Tools). Nhanh, riêng tư, không quảng cáo."
+    />
+    <meta name="twitter:image" content="https://sonpt.dev/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="sonpt.dev: Hệ sinh thái công cụ web miễn phí của Phạm Thanh Sơn"
+    />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('sonpt-theme');
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'dark' || saved === 'light'
+            ? saved
+            : prefersDark
+              ? 'dark'
+              : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"><!--ssr-outlet--></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
